@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Диагностический модуль — в разработке</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+  <style>
+    .stub {
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 2rem;
+      text-align: center;
+    }
+    .stub__card {
+      max-width: 640px;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-lg);
+      padding: 3rem 2rem;
+      box-shadow: var(--shadow-lg);
+    }
+    .stub__icon {
+      font-size: 3rem;
+      margin-bottom: 1.25rem;
+    }
+    .stub h1 {
+      font-size: clamp(1.5rem, 3vw, 2rem);
+      margin-bottom: 1rem;
+    }
+    .stub p {
+      color: var(--text-muted);
+      margin-bottom: 2rem;
+      line-height: 1.7;
+    }
+    .stub__actions {
+      display: flex;
+      gap: 1rem;
+      justify-content: center;
+      flex-wrap: wrap;
+    }
+  </style>
+</head>
+<body>
+  <main class="stub">
+    <div class="stub__card">
+      <div class="stub__icon">🧪</div>
+      <h1>Диагностический модуль <span class="grad">в разработке</span></h1>
+      <p>
+        Здесь скоро появится программное обеспечение с набором диагностик
+        для оценки надпрофессиональных навыков будущих педагогов
+        в условиях геймификации.
+      </p>
+      <div class="stub__actions">
+        <a href="index.html" class="btn btn--primary">← Вернуться на главную</a>
+        <a href="index.html#results" class="btn btn--ghost">К результатам</a>
+      </div>
+    </div>
+  </main>
+  <script src="js/script.js"></script>
+</body>
+</html>

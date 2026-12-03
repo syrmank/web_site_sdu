@@ -1,0 +1,654 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Геймификация в образовательной деятельности — исследование</title>
+  <meta name="description" content="Научное исследование: модели геймификации, педагогические модификации и технология развития надпрофессиональных навыков будущих педагогов." />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@500;600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+
+  <!-- Прогресс прокрутки -->
+  <div class="progress" id="progress" aria-hidden="true"></div>
+
+  <!-- ================= HEADER ================= -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a href="#home" class="logo" aria-label="На главную">
+        <span class="logo__mark">Г</span>
+        <span class="logo__text">
+          Геймификация
+          <small>в образовании</small>
+        </span>
+      </a>
+
+      <nav class="nav" id="nav">
+		<a class="nav__link" href="#media">Медиа</a>
+        <a href="#about" class="nav__link">Об исследовании</a>
+        <a href="#models" class="nav__link">Модели</a>
+        <a href="#technology" class="nav__link">Технология</a>
+        <a href="#results" class="nav__link">Результаты</a>
+        <a href="app.html" class="btn btn--sm btn--primary nav__cta">Диагностики</a>
+      </nav>
+
+      <div class="header__actions">
+        <button class="icon-btn" id="themeToggle" aria-label="Переключить тему" title="Светлая / тёмная тема">
+          <svg class="ico-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+            <circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/>
+          </svg>
+          <svg class="ico-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/>
+          </svg>
+        </button>
+        <button class="icon-btn burger" id="burger" aria-label="Открыть меню" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- ================= HERO ================= -->
+    <section class="hero" id="home">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="hero__grid" aria-hidden="true"></div>
+
+      <div class="container hero__inner">
+        <span class="eyebrow reveal">
+          <span class="eyebrow__dot"></span>
+          Научное исследование · Педагогика · EdTech
+        </span>
+
+        <h1 class="hero__title reveal">
+          Геймификация<br />
+          в образовательной<br />
+          <span class="grad">деятельности</span>
+        </h1>
+
+        <p class="hero__lead reveal">
+          Теория и практика образования, включающая игровые закономерности и принципы,
+          методы и приёмы, технологии, техники и механики, которые используются для
+          управления мотивацией и поведением субъектов образовательной деятельности.
+        </p>
+
+        <div class="hero__actions reveal">
+          <a href="#models" class="btn btn--primary">
+            Изучить модели
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a href="app.html" class="btn btn--ghost">Перейти к диагностикам</a>
+        </div>
+
+        <ul class="hero__stats reveal">
+          <li><b>4</b><span>модели геймификации</span></li>
+          <li><b>8</b><span>граней «Октализа»</span></li>
+          <li><b>3</b><span>фазы технологии</span></li>
+          <li><b>3</b><span>группы навыков</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= ABOUT ================= -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section__head reveal">
+          <span class="eyebrow"><span class="eyebrow__dot"></span>Об исследовании</span>
+          <h2 class="section__title">Что такое <span class="grad">геймификация</span></h2>
+        </div>
+
+        <div class="about">
+          <blockquote class="quote reveal">
+            <p>
+              «Геймификация — теория и практика образования, включающая игровые
+              закономерности и принципы, методы и приёмы, технологии, техники и
+              механики, которые используются для управления мотивацией и поведением
+              субъектов образовательной деятельности».
+            </p>
+            <footer>Асташова Н.&nbsp;А., Бондырева С.&nbsp;К., Попова О.&nbsp;С.</footer>
+          </blockquote>
+
+          <div class="about__cards">
+            <article class="card reveal">
+              <div class="card__icon">🎯</div>
+              <h3>Цель исследования</h3>
+              <p>Описание и реализация технологии развития надпрофессиональных навыков будущих педагогов в условиях геймификации.</p>
+            </article>
+            <article class="card reveal">
+              <div class="card__icon">🧩</div>
+              <h3>Педагогическая модификация</h3>
+              <p>Адаптация классических игровых моделей к задачам образовательного процесса и командной работы.</p>
+            </article>
+            <article class="card reveal">
+              <div class="card__icon">📊</div>
+              <h3>Результативно-диагностический элемент</h3>
+              <p>Оценка результативности через корреляционный анализ систематизированных тестов и диагностик.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section
+	<!-- ============================================================
+     СЕКЦИЯ: ВИДЕО И ПРЕЗЕНТАЦИИ
+     Вставьте этот блок в index.html между секцией «Результаты»
+     и блоком CTA «Перейти к диагностическому модулю».
+     ============================================================ -->
+<section class="section section--alt" id="media">
+  <div class="container">
+    <div class="section__head section__head--center reveal">
+      <h2 class="section__title">Видеоматериалы и <span class="grad">презентации</span></h2>
+      <p class="section__sub">Записи и раздаточные материалы исследования. Каждый блок свёрнут — нажмите на заголовок, чтобы раскрыть.</p>
+    </div>
+
+    <h3 class="media-group-title reveal">Видеоролики с Яндекс.Диска</h3>
+
+    <div class="spoilers reveal">
+
+      <!-- Видео 1 -->
+      <details class="spoiler">
+        <summary class="spoiler__head">
+          <span class="spoiler__title">Видеоролик № 1 — «Лекция 1»</span>
+          <span class="spoiler__icon" aria-hidden="true"></span>
+        </summary>
+        <div class="spoiler__body">
+          <div class="media-frame">
+            <iframe data-src="https://disk.yandex.ru/i/aB32a8Xjh2FSgg" allow="autoplay; encrypted-media; fullscreen" allowfullscreen></iframe>
+            <div class="media-frame__placeholder">
+              <span class="media-frame__emoji">🎥</span>
+              <p>Место для первого видеоролика</p>
+              <span>Вставьте iframe Яндекс.Диска</span>
+            </div>
+          </div>
+        </div>
+      </details>
+
+      <!-- Видео 2 -->
+      <details class="spoiler">
+        <summary class="spoiler__head">
+          <span class="spoiler__title">Видеоролик № 2 — «Название ролика»</span>
+          <span class="spoiler__icon" aria-hidden="true"></span>
+        </summary>
+        <div class="spoiler__body">
+          <div class="media-frame">
+            <!-- Раскомментируйте iframe и подставьте свою ссылку с Яндекс.Диска:
+            <iframe data-src="https://yadi.sk/i/ВАШ_ID_ВИДЕО_2" allow="autoplay; encrypted-media; fullscreen" allowfullscreen></iframe>
+            -->
+            <div class="media-frame__placeholder">
+              <span class="media-frame__emoji">🎥</span>
+              <p>Место для второго видеоролика</p>
+              <span>Вставьте iframe Яндекс.Диска</span>
+            </div>
+          </div>
+        </div>
+      </details>
+
+    </div>
+
+    <h3 class="media-group-title reveal">Презентации</h3>
+
+    <div class="spoilers reveal">
+
+      <!-- Презентация 1 -->
+      <details class="spoiler">
+        <summary class="spoiler__head">
+          <span class="spoiler__title">Развитие личностных навыков — 14.10.2026</span>
+          <span class="spoiler__icon" aria-hidden="true"></span>
+        </summary>
+        <div class="spoiler__body">
+          <div class="media-frame media-frame--doc">
+            <iframe data-src="Скрябина ДЮ, 14.10.2026.pdf" title="Развитие личностных навыков"></iframe>
+          </div>
+          <div class="media-actions">
+            <a class="btn btn--ghost btn--sm" href="Скрябина ДЮ, 14.10.2026.pdf" download>Скачать PDF</a>
+          </div>
+        </div>
+      </details>
+
+      <!-- Презентация 2 -->
+      <details class="spoiler">
+        <summary class="spoiler__head">
+          <span class="spoiler__title">Геймификация в производственной сфере — 23.10.2026</span>
+          <span class="spoiler__icon" aria-hidden="true"></span>
+        </summary>
+        <div class="spoiler__body">
+          <div class="media-frame media-frame--doc">
+            <iframe data-src="Скрябина ДЮ, 23.10.2026-2 (1).pdf" title="Геймификация в производственной сфере"></iframe>
+          </div>
+          <div class="media-actions">
+            <a class="btn btn--ghost btn--sm" href="Скрябина ДЮ, 23.10.2026-2 (1).pdf" download>Скачать PDF</a>
+          </div>
+        </div>
+      </details>
+
+      <!-- Презентация 3 -->
+      <details class="spoiler">
+        <summary class="spoiler__head">
+          <span class="spoiler__title">Геймификация в образовании: от теории к практике</span>
+          <span class="spoiler__icon" aria-hidden="true"></span>
+        </summary>
+        <div class="spoiler__body">
+          <div class="media-frame media-frame--doc">
+            <iframe data-src="Zolotaya_lektsia-1.pdf" title="Геймификация в образовании"></iframe>
+          </div>
+          <div class="media-actions">
+            <a class="btn btn--ghost btn--sm" href="Zolotaya_lektsia-1.pdf" download>Скачать PDF</a>
+          </div>
+        </div>
+      </details>
+
+    </div>
+  </div>
+</section>
+
+
+    <!-- ================= MODELS INTRO ================= -->
+    <section class="section section--tight" id="models">
+      <div class="container">
+        <div class="section__head section__head--center reveal">
+          <span class="eyebrow"><span class="eyebrow__dot"></span>Модели геймификации</span>
+          <h2 class="section__title">Четыре подхода —<br /><span class="grad">одна педагогическая логика</span></h2>
+          <p class="section__sub">
+            Каждая модель рассмотрена в двух плоскостях: оригинальная авторская структура
+            и её педагогическая модификация, адаптированная под образовательную деятельность.
+          </p>
+        </div>
+
+        <div class="model-nav reveal">
+          <a href="#werbach" class="model-chip">Вербах и Хантер</a>
+          <a href="#octalysis" class="model-chip">Октализ Ю-Кай Чоу</a>
+          <a href="#elearning" class="model-chip">E-learning модель</a>
+          <a href="#bartle" class="model-chip">Типы игроков Бартла</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= WERBACH ================= -->
+    <section class="section section--alt" id="werbach">
+      <div class="container">
+        <div class="model-head reveal">
+          <span class="model-head__num">01</span>
+          <div>
+            <h2 class="model-head__title">Модель геймификации К.&nbsp;Вербаха и Д.&nbsp;Хантера</h2>
+            <p class="model-head__sub">Шесть шагов проектирования — от бизнес-цели до инструментария</p>
+          </div>
+        </div>
+
+        <div class="table-card reveal">
+          <div class="table-card__head">
+            <span class="table-card__col">№</span>
+            <span class="table-card__col">Модель К. Вербаха и Д. Хантера</span>
+            <span class="table-card__col">Педагогическая модификация</span>
+          </div>
+          <div class="table-card__body">
+            <div class="table-card__row">
+              <span class="table-card__num">01</span>
+              <span class="table-card__orig">Определение цели бизнеса</span>
+              <span class="table-card__mod">Цель</span>
+            </div>
+            <div class="table-card__row">
+              <span class="table-card__num">02</span>
+              <span class="table-card__orig">Описание желательного поведения</span>
+              <span class="table-card__mod">Поведение при выполнении проекта</span>
+            </div>
+            <div class="table-card__row">
+              <span class="table-card__num">03</span>
+              <span class="table-card__orig">Описание игроков</span>
+              <span class="table-card__mod">Распределение ролей</span>
+            </div>
+            <div class="table-card__row">
+              <span class="table-card__num">04</span>
+              <span class="table-card__orig">Разработка циклов активности</span>
+              <span class="table-card__mod">Мотивация участников</span>
+            </div>
+            <div class="table-card__row">
+              <span class="table-card__num">05</span>
+              <span class="table-card__orig">Не забывать о развлечении</span>
+              <span class="table-card__mod">Наличие «сюрпризного» момента</span>
+            </div>
+            <div class="table-card__row">
+              <span class="table-card__num">06</span>
+              <span class="table-card__orig">Использование подходящих инструментов</span>
+              <span class="table-card__mod">Инструментарий</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= OCTALYSIS ================= -->
+    <section class="section" id="octalysis">
+      <div class="container">
+        <div class="model-head reveal">
+          <span class="model-head__num">02</span>
+          <div>
+            <h2 class="model-head__title">«Октализ — восьмигранник» Ю-Кай Чоу</h2>
+            <p class="model-head__sub">Восемь внутренних драйверов мотивации и их педагогическое прочтение</p>
+          </div>
+        </div>
+
+        <div class="octa-grid reveal">
+          <article class="octa-card">
+            <span class="octa-card__num">1</span>
+            <h3>Потребность в общении, собственная значимость</h3>
+            <p class="octa-card__mod">Значимость</p>
+          </article>
+          <article class="octa-card">
+            <span class="octa-card__num">2</span>
+            <h3>Потребность в развитии и достижении успеха</h3>
+            <p class="octa-card__mod">Развитие и достижение успеха (успешность)</p>
+          </article>
+          <article class="octa-card">
+            <span class="octa-card__num">3</span>
+            <h3>Потребность в развитии творческих способностей</h3>
+            <p class="octa-card__mod">Развитие творческих способностей</p>
+          </article>
+          <article class="octa-card">
+            <span class="octa-card__num">4</span>
+            <h3>Потребность в обладании и контролировании чего-либо</h3>
+            <p class="octa-card__mod">Контроль и самоконтроль</p>
+          </article>
+          <article class="octa-card">
+            <span class="octa-card__num">5</span>
+            <h3>Потребность в социальных связях и влиянии на других людей</h3>
+            <p class="octa-card__mod">Социальные связи и отношения</p>
+          </article>
+          <article class="octa-card">
+            <span class="octa-card__num">6</span>
+            <h3>Желание получать что-то</h3>
+            <p class="octa-card__mod">Получение нового опыта</p>
+          </article>
+          <article class="octa-card">
+            <span class="octa-card__num">7</span>
+            <h3>Любознательность и непредсказуемость</h3>
+            <p class="octa-card__mod">Любознательность и непредсказуемость</p>
+          </article>
+          <article class="octa-card">
+            <span class="octa-card__num">8</span>
+            <h3>Стремление избегать негативных последствий и потерь</h3>
+            <p class="octa-card__mod">Отсутствие потерь, преодоление и закрепление нового опыта</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= E-LEARNING ================= -->
+    <section class="section section--alt" id="elearning">
+      <div class="container">
+        <div class="model-head reveal">
+          <span class="model-head__num">03</span>
+          <div>
+            <h2 class="model-head__title">Модель геймификации для электронного обучения</h2>
+            <p class="model-head__sub">М. Юрх, Г. Вукович и Р. Пинтар — восемь уровней проектирования</p>
+          </div>
+        </div>
+
+        <div class="table-card reveal">
+          <div class="table-card__head">
+            <span class="table-card__col">№</span>
+            <span class="table-card__col">Модель для электронного обучения</span>
+            <span class="table-card__col">Педагогическая модификация</span>
+          </div>
+          <div class="table-card__body">
+            <div class="table-card__row">
+              <span class="table-card__num">01</span>
+              <span class="table-card__orig">Менеджмент электронного обучения</span>
+              <span class="table-card__mod">Механика обучения</span>
+            </div>
+            <div class="table-card__row">
+              <span class="table-card__num">02</span>
+              <span class="table-card__orig">Значимые факторы</span>
+              <span class="table-card__mod">Факторы и структура обучения</span>
+            </div>
+            <div class="table-card__row">
+              <span class="table-card__num">03</span>
+              <span class="table-card__orig">Элементы опыта пользователя</span>
+              <span class="table-card__mod">Изучение и понимание базовых знаний</span>
+            </div>
+            <div class="table-card__row">
+              <span class="table-card__num">04</span>
+              <span class="table-card__orig">Фазы разработки (анализ, планирование, развитие, применение, оценивание)</span>
+              <span class="table-card__mod">Фазы разработки (анализ, планирование, развитие, применение, оценивание)</span>
+            </div>
+            <div class="table-card__row">
+              <span class="table-card__num">05</span>
+              <span class="table-card__orig">Игровые механики</span>
+              <span class="table-card__mod">Непосредственно игра</span>
+            </div>
+            <div class="table-card__row">
+              <span class="table-card__num">06</span>
+              <span class="table-card__orig">Игровая динамика</span>
+              <span class="table-card__mod">Динамика</span>
+            </div>
+            <div class="table-card__row">
+              <span class="table-card__num">07</span>
+              <span class="table-card__orig">Элементы геймификации в электронном обучении</span>
+              <span class="table-card__mod">Элементы геймификации (модель PBL)</span>
+            </div>
+            <div class="table-card__row">
+              <span class="table-card__num">08</span>
+              <span class="table-card__orig">Влияние на студентов</span>
+              <span class="table-card__mod">Закрепление полученных знаний / рефлексия</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= BARTLE ================= -->
+    <section class="section" id="bartle">
+      <div class="container">
+        <div class="model-head reveal">
+          <span class="model-head__num">04</span>
+          <div>
+            <h2 class="model-head__title">Системная игра «Многопользовательское подземелье»</h2>
+            <p class="model-head__sub">Чак Кунрадт, Роберт Бартл — четыре типа игроков и их роли в команде</p>
+          </div>
+        </div>
+
+        <div class="players-grid reveal">
+          <article class="player-card">
+            <div class="player-card__icon">💰</div>
+            <h3 class="player-card__name">Накопители</h3>
+            <div class="player-card__block">
+              <span class="player-card__label">Оригинал</span>
+              <p>Для них важно накопление мощи, денег, крутых артефактов — любых игровых благ и ресурсов.</p>
+            </div>
+            <div class="player-card__block player-card__block--mod">
+              <span class="player-card__label">Педагогическая модификация</span>
+              <p>Владеют знаниями и умениями, часто могут и будут выступать лидерами при организации игрового действия.</p>
+            </div>
+          </article>
+
+          <article class="player-card">
+            <div class="player-card__icon">⚔️</div>
+            <h3 class="player-card__name">Киллеры</h3>
+            <div class="player-card__block">
+              <span class="player-card__label">Оригинал</span>
+              <p>Главная мотивация — превосходство над другими игроками, доминирование, властвование.</p>
+            </div>
+            <div class="player-card__block player-card__block--mod">
+              <span class="player-card__label">Педагогическая модификация</span>
+              <p>В основном субъекты не командные игроки, им сложно действовать по установленному в группе порядку, выполнять чьи-либо поручения.</p>
+            </div>
+          </article>
+
+          <article class="player-card">
+            <div class="player-card__icon">🧭</div>
+            <h3 class="player-card__name">Исследователи</h3>
+            <div class="player-card__block">
+              <span class="player-card__label">Оригинал</span>
+              <p>Им интересно изучать игровой мир и раскрывать его тайны. Они не гонятся за активными действиями и сражениями.</p>
+            </div>
+            <div class="player-card__block player-card__block--mod">
+              <span class="player-card__label">Педагогическая модификация</span>
+              <p>Игроки, которые имеют системное мышление; им важно получить «правильный», точный результат; не участвуют в соревновании. В основном работают по заданным целям.</p>
+            </div>
+          </article>
+
+          <article class="player-card">
+            <div class="player-card__icon">💬</div>
+            <h3 class="player-card__name">Социальщики</h3>
+            <div class="player-card__block">
+              <span class="player-card__label">Оригинал</span>
+              <p>Для них важно общение с другими игроками. Социальное взаимодействие и взаимопонимание.</p>
+            </div>
+            <div class="player-card__block player-card__block--mod">
+              <span class="player-card__label">Педагогическая модификация</span>
+              <p>Выстраивают активную коммуникацию внутри команды, а также с внешними игроками. Могут точно и чётко сформулировать вопросы и ответы.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= TECHNOLOGY ================= -->
+    <section class="section section--alt" id="technology">
+      <div class="container">
+        <div class="section__head section__head--center reveal">
+          <span class="eyebrow"><span class="eyebrow__dot"></span>Педагогическая технология</span>
+          <h2 class="section__title">Три фазы <span class="grad">игрового процесса</span></h2>
+          <p class="section__sub">
+            Под педагогической технологией понимается «совместная деятельность будущих педагогов
+            и организатора гейма (управляющий / организатор / коуч) с учётом всех педагогических
+            единиц образовательного процесса».
+          </p>
+        </div>
+
+        <ol class="timeline">
+          <li class="timeline__item reveal">
+            <div class="timeline__marker">1</div>
+            <div class="timeline__body">
+              <h3>Фаза погружения (отправление)</h3>
+              <p>Подготовительный этап, который предшествует непосредственному входу в игровой мир.</p>
+            </div>
+          </li>
+
+          <li class="timeline__item reveal">
+            <div class="timeline__marker">2</div>
+            <div class="timeline__body">
+              <h3>Фаза инициации</h3>
+              <p class="timeline__lead">Состоит из трёх последовательных этапов:</p>
+              <ul class="steps">
+                <li>
+                  <span class="steps__label">Включение в гейм</span>
+                  Этап преодоления первых препятствий и изучения исходных данных по заданным условиям игры. Игрок воспринимает окружающее как совокупность объектов, изучает основные законы этого мира.
+                </li>
+                <li>
+                  <span class="steps__label">Возможный выход</span>
+                  Этап проверки вовлечённости, на котором некоторые участники могут ощутить непонимание правил, дискомфорт в команде, масштаб предстоящей работы и выйти из процесса игры: осознанный выбор и сплочение. При решении поставленных задач команда становится единым организмом. Каждый участник принимает свою роль и формирует личную мотивацию для продолжения игры.
+                </li>
+                <li>
+                  <span class="steps__label">Гейм</span>
+                  Основной этап. На данном этапе происходит развитие как внутренней, так и внешней мотивации через игровую деятельность; интуитивное завершение и интеграция опыта. Участники получают ответы на поставленные задачи, проходят все грани «Восьмигранника» Ю-Кай Чоу, что способствует окончательному формированию сплочённой команды с распределёнными ролями и взаимным принятием в условиях геймификации.
+                </li>
+              </ul>
+            </div>
+          </li>
+
+          <li class="timeline__item reveal">
+            <div class="timeline__marker">3</div>
+            <div class="timeline__body">
+              <h3>Фаза доигрывания</h3>
+              <p>Стадии выхода из игрового контекста, осуществляемые в следующем порядке:</p>
+              <div class="chips">
+                <span class="chip">Отказ от возвращения</span>
+                <span class="chip">Формальный выход из игры</span>
+                <span class="chip">Свобода на участие в игре</span>
+              </div>
+              <p class="timeline__note">
+                Представленные фазы геймификации нацелены на организацию командной работы,
+                главная задача которой — оценка вклада каждого в общее дело.
+              </p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ================= RESULTS ================= -->
+    <section class="section" id="results">
+      <div class="container">
+        <div class="section__head section__head--center reveal">
+          <span class="eyebrow"><span class="eyebrow__dot"></span>Результаты</span>
+          <h2 class="section__title">Результативно-диагностический <span class="grad">элемент</span></h2>
+          <p class="section__sub">
+            Оценка результативности реализации технологии предполагает проведение корреляционного
+            анализа систематизированных тестов и диагностик, связанных с надпрофессиональными
+            навыками, и их систематизацию по выделенным группам.
+          </p>
+        </div>
+
+        <div class="groups">
+          <article class="group reveal">
+            <div class="group__icon">🧠</div>
+            <h3>Психологические</h3>
+            <p>Диагностики, направленные на оценку внутренних процессов, мотивации и саморегуляции участников.</p>
+          </article>
+          <article class="group reveal">
+            <div class="group__icon">🌱</div>
+            <h3>Личностные</h3>
+            <p>Инструменты оценки личностного роста, рефлексии и индивидуальных качеств будущего педагога.</p>
+          </article>
+          <article class="group reveal">
+            <div class="group__icon">🤝</div>
+            <h3>Социальные</h3>
+            <p>Методики изучения коммуникации, командного взаимодействия и распределения ролей.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CTA ================= -->
+    <section class="cta" id="diagnostics">
+      <div class="cta__glow" aria-hidden="true"></div>
+      <div class="container cta__inner reveal">
+        <h2 class="cta__title">Перейти к диагностическому модулю</h2>
+        <p class="cta__text">
+          Программное обеспечение с набором диагностик для оценки надпрофессиональных навыков
+          будущих педагогов в условиях геймификации. Скоро — в открытом доступе.
+        </p>
+        <a href="app.html" class="btn btn--primary btn--lg">
+          Открыть диагностики
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+        </a>
+        <p class="cta__hint">Модуль находится в разработке — ссылка ведёт на страницу-заглушку</p>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <span class="logo__mark">Г</span>
+        <div>
+          <strong>Геймификация в образовательной деятельности</strong>
+          <p>Научное исследование · Педагогическая технология развития надпрофессиональных навыков</p>
+        </div>
+      </div>
+      <nav class="footer__nav">
+        <a href="#about">Об исследовании</a>
+        <a href="#models">Модели</a>
+        <a href="#technology">Технология</a>
+        <a href="#results">Результаты</a>
+      </nav>
+    </div>
+    <div class="container footer__bottom">
+      <span>© <span id="year"></span> Все права защищены</span>
+      <span>Материалы диссертационного исследования</span>
+    </div>
+  </footer>
+
+  <button class="to-top" id="toTop" aria-label="Наверх">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+  </button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
